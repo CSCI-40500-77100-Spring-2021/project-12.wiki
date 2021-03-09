@@ -4,6 +4,8 @@ John, age 45, is a computer science professor at Hunter College in New York City
 
 Dropbox and Blackboard collaborate has proven to be quite inefficient for organizing records and lecture material. He would also like a place to take notes live where students can see the notes afterwards. Having the convenience of all these features in one application would prove to be useful for him.
 
+View all personas here: [persona wiki](https://github.com/CSCI-40500-77100-Spring-2021/project-12/wiki/Personas)
+
 ## Scenarios
 
 ### Scenario 1
