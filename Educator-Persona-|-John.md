@@ -8,10 +8,17 @@ View all personas here: [persona wiki](https://github.com/CSCI-40500-77100-Sprin
 
 ## Scenarios
 
-### Scenario 1
+### Extra Credit Assignment
 
-...
+John is a professor at Hunter College teaching an introductory computer science course. As his course focuses more on theories and concepts, his students learn best when he can draw and explain on the white board. John also incorporates group work and small hands-on activities to help his students understand the material better.
+
+As John's teaching method relies heavily on in-person interaction, the switch to online learning during COVID caused many of his students to have a harder time understanding his course material. To make up for this, John has decided to give extra credit assignments due at the end of the semester as a way for his students to learn the material at their own pace and have an opportunity to boost their grade.
+
+The assignments John had come up with are summary reports on each major topic in class, online assessments for each major topic in class, and a small group project for one major topic in class. As these assignments are extra credit, he wants a way to separate these assignments from the mandatory assignments. John also wants an organized way to be able to keep track of which students did the extra credit and which students did not.
+
+Using the ability to add new sections in Conveniote, John creates a new section under "Assignments" for extra credit. He assigns this new section a category named "extra credit" so when students submit their assignment with this category checked, their submission is automatically sent to the extra credit section and John is notified. This allows John to store and organize his assignments in the way that he wants. John also makes use of the "Grades" feature of Conveniote, which stores a list of his students and their current grades in his class. He can add a new category under "Grades" for extra credit and assign his own percentage. He can also create a label which marks on his list which students did extra credit and which students did not.
 
 #### User Stories
-1. ...
-1. ...
+1. As a teacher, I want to be able to break down grades into multiple categories and have the grades for each of my students be automatically calculated based on the percentages I assign. 
+1. As a teacher, I want to be able to store submissions from my students in the app for easy access and be able to categorize them for better organization.
+1. As a teacher and a student, I want to be able to customize the app in a way that suits my needs.
