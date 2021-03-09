@@ -8,11 +8,16 @@ View all personas here: [persona wiki](https://github.com/CSCI-40500-77100-Sprin
 
 ## Scenarios
 
-### Scenario 1
+### From Paper to Prorgam
+Jenny has been handwriting her notes and finds it difficult to keep track of her notes and have them organized. She wants to move to an online note taking system where she can easily access her notes in an organized way. 
 
-...
+Jenny also struggles with finding documents and material for her classes. Searching through folders and going to different websites makes it difficult and time consuming to find all the different documents that she needs. 
+
+With learning being moved to online learning due to COVID, a place to store online lectures is also needed as they need to be more easily accessible.
+
+With Conveniote Jenny is able to have her notes sorted by lectures or topics and is able to find them very easily. She is also able to customize the layout to match her specific needs and organization methods. Jenny is also able to store all documents that she received onto Conveniote and access them when needed. This includes video lectures as well.
 
 #### User Stories
-1. ...
-1. ...
-
+1. As a student, I want to be able to take notes on an electronic device and find them in an easy way.
+2. As a student, I want to be able to store electronic documents and videos and access them without having to search through multiple sources.
+3. As a student, I want the ability to see all my courses and notes on one application.
