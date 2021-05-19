@@ -1,0 +1,1 @@
+Added a TOS checkbox and page. There is a TOS html page that is just a text file that shows the TOS. The checkbox is placed on the register page when people register.
