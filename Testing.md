@@ -1,4 +1,4 @@
-URL to the code of the two test classes that created in Github:
+URL to the code of the two test classes that are created in Github:
 https://github.com/CSCI-40500-77100-Spring-2021/project-12/blob/master/app/SE/tests.py 
 
 URL of a recent test run of the project:
